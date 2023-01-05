@@ -1,8 +1,8 @@
 ![clock in](assets/UserClock.png)
 
 ## 使用元件  
-1. [ClockRecord](https://github.com/ritachien/attendace-system-vue/wiki/ClockRecord)  
-2. [GoogleMap](https://github.com/ritachien/attendace-system-vue/wiki/GoogleMap)  
+1. [ClockRecord](https://github.com/ritachien/attendance-system-vue/wiki/ClockRecord)  
+2. [GoogleMap](https://github.com/ritachien/attendance-system-vue/wiki/GoogleMap)  
    
 ## 說明  
 為兩個子元件的溝通橋樑，由父層元件定義 methods 跟狀態，同步更新兩個子元件的內容。  
