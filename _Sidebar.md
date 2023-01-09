@@ -16,7 +16,7 @@
 ### User  
 * [UserLogin (登入功能)](https://github.com/ritachien/attendance-system-vue/wiki/UserLogin)  
 * [UserClock (user 主頁面) - 自動跳轉至 GPS 打卡路由](https://github.com/ritachien/attendance-system-vue/wiki/UserClock)  
-* [GpsClock (GPS 打卡頁面)](https://github.com/ritachien/attendance-system-vue/wiki/UserList)  
+* [GpsClock (GPS 打卡頁面)](https://github.com/ritachien/attendance-system-vue/wiki/GpsClock)  
 * [UserEdit (員工修改個人資料)](https://github.com/ritachien/attendance-system-vue/wiki/UserEdit)  
 
 
