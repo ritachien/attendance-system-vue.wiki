@@ -1,4 +1,4 @@
-![user record](assets/QrReader.png)  
+![QrReader](assets/QrReader.png)  
 
 ## 功能  
 1. User 可以掃描 QRcode 完成打卡。  
@@ -12,4 +12,4 @@
 - [x] 沒有開相機權限，顯示錯誤訊息。  
 - [x] 無法解讀出正確格式字串(UUID)，顯示錯誤訊息。  
 - [x] 打卡失敗顯示錯誤訊息。  
-
+- [x] 掃描過期的 QRcode 無法打卡。  

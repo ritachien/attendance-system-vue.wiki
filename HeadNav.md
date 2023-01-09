@@ -7,4 +7,10 @@
 
 ## 說明  
 登入狀態及當前使用者由 pinia 進行狀態管理。  
-從 stores 取得 `isAuthenticated` 及 `currentUser` 資料，並依取得資料判定狀態後，重新渲染按鈕(及 router-link)。
+從 stores 取得 `isAuthenticated` 及 `currentUser` 資料，並依取得資料判定狀態後，重新渲染按鈕(及 router-link)。  
+
+## 手動測試通過項目  
+- [x] 登入成功時，會顯示登出按鈕；登入前及登出後都不會顯示。  
+- [x] 「AMS」文字預設連結到該身分首頁，登入前因為預設是 user 首頁，所以點選後會提示沒有權限。  
+- [x] 登出 Icon 能成功登出，並刪除 localStorage 裡的 Token。  
+- [x] 其他 Icon 能正確跳轉頁面。  
